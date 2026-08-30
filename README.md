@@ -1,5 +1,4 @@
 Restaurant Website
-
 A fully responsive, multi-page restaurant website built from scratch using  HTML and CSS This project was created to showcase my front-end development skills and ability to deploy a live website.
 
 🌐 Live Demo
