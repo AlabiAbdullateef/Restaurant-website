@@ -1,12 +1,8 @@
-const menuBtn=document.getElementById("menu-btn");
-const navMenu=document.getElementById("nav-menu");
 
-menuBtn.addEventListener("click",function(){
-  navMenu.classList.toggle("active");
-  if(navMenu.classList.contains("active")){
-    menuBtn.innerHTML="&times;";
-  } else {
-    menuBtn.innerHTML="&#9776;";
-  }
-});
- 
+  const btn = document.getElementById('menu-btn');
+  const nav = document.getElementById('nav-menu');
+
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('active');
+    btn.innerHTML = open ? '&#10005;' : '&#9776;';
+  })
